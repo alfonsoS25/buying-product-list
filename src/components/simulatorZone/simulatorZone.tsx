@@ -25,7 +25,7 @@ export const SimulationValuesEl: React.FC<SimulationProps> = ({
     <div className="p-10 bg-blue-800 text-white flex">
       <label className="p-3 bg-blue-800 text-white flex">sell quantity</label>
       <input
-        className="p-2 m-2 bg-white text-black flex"
+        className="p-2 m-2 bg-white text-black flex w-full"
         value={product.quantityMade}
         onChange={(e) => setQuantityMade(e.target.value)}
       ></input>

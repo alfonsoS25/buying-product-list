@@ -14,7 +14,7 @@ export const TotalTable: React.FC<TotalTableProps> = ({ product }) => {
   );
 
   return (
-    <div className="p-10 bg-blue-800 text-white flex">
+    <div className="p-10 bg-blue-800 text-white flex flex-col sm:flex-row">
       <div className="p-6 m-2 bg-blue-600 text-white w-full rounded-2xl">
         cost :{total.totalPrice}
       </div>
